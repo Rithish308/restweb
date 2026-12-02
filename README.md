@@ -1,4 +1,4 @@
-# Ex.06 Restaurant Website
+# Ex.05 Restaurant Website
 ## Date:2/12/2026
 
 ## AIM:
