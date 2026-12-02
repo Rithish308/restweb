@@ -555,6 +555,10 @@ body {
 ```
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 131616" src="https://github.com/user-attachments/assets/f9fa55f8-ee18-44d7-b5b3-5e466ae96dc4" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 131647" src="https://github.com/user-attachments/assets/8b8cc2db-35df-492c-93fb-1ed0c1b22621" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 131656" src="https://github.com/user-attachments/assets/2fc1d959-ded3-4764-b14c-d6623246af34" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 131711" src="https://github.com/user-attachments/assets/ec7d71e1-2ad3-4b45-b2ef-104d4b38cd49" />
 
 
 ## RESULT:
